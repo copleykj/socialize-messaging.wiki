@@ -1,3 +1,6 @@
+Following you will find publications that were originally included with this package. Since every app is different they were removed so that you can adjust them to your liking.
+For all of these to work properly you will need `tmeasday:publish-with-relations`, `meteorhacks:unblock` and `socialize:user-model` packages to be included.
+
 ```javascript
 var publicationOptionsSchema = new SimpleSchema({
   limit:{
